@@ -5,7 +5,7 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=24&duration=3000&pause=1000&color=8957FF&center=true&vCenter=true&width=950&lines=Founder+%26+Product+Builder;Software+Engineer;Building+NiruX;Building+TitanChatX;Engineering+Technology+That+Matters"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=24&duration=3000&pause=1000&color=8957FF&center=true&vCenter=true&width=950&lines=Founder+%26+Product+Builder;Software+Engineer;Building+NiruX;Building+Slantz;Engineering+Technology+That+Matters"/>
 
 <br><br>
 
@@ -32,7 +32,7 @@ My work combines software engineering, product development, and entrepreneurial 
 ### Ventures
 
 - **NiruX** — AI-powered learning and productivity platform.
-- **TitanChatX** — Social communication and interactive experiences platform.
+- **Slantz** — Social communication and interactive experiences platform.
 
 ### Professional Interests
 
@@ -78,12 +78,12 @@ NiruX is an AI-powered learning ecosystem focused on making education more perso
 
 ---
 
-## TitanChatX
+## Slantz
 ### Next-Generation Social Communication Platform
 
 <img src="https://img.shields.io/badge/PRODUCT-SOCIAL%20%26%20COMMUNICATION-8957FF?style=for-the-badge"/>
 
-TitanChatX is a social communication platform designed to bring messaging, entertainment, and interactive experiences together.
+Slantz is a social communication platform designed to bring messaging, entertainment, and interactive experiences together.
 
 **Product Vision**
 
@@ -95,10 +95,10 @@ TitanChatX is a social communication platform designed to bring messaging, enter
 - Personalized social interactions
 - Interactive gaming experiences
 
-**Explore TitanChatX**
+**Explore Slantz**
 
-- Website: https://titanchatx.questtitan.in
-- Android Releases: https://github.com/Devasena-K09/TitanChatX-Releases
+- Website: https://Slantz.questtitan.in
+- Android Releases: https://github.com/Devasena-K09/Slantz-Releases
 
 **CHAT. PLAY. DOMINATE.**
 
@@ -109,7 +109,7 @@ TitanChatX is a social communication platform designed to bring messaging, enter
 My current work revolves around building products, improving engineering capabilities, and exploring emerging technologies.
 
 - Developing and improving NiruX
-- Engineering TitanChatX
+- Engineering Slantz
 - Artificial Intelligence and Generative AI
 - Flutter and Android Development
 - Full-Stack Software Development
@@ -127,13 +127,13 @@ An intelligent learning ecosystem focused on personalized education, AI assistan
 
 **Focus:** AI, Learning Systems, Product Engineering
 
-### TitanChatX — Social Communication Platform
+### Slantz — Social Communication Platform
 
 A next-generation social messenger combining communication with interactive digital experiences.
 
 **Technology:** Flutter, Firebase, Android Development
 
-[Explore Releases](https://github.com/Devasena-K09/TitanChatX-Releases)
+[Explore Releases](https://github.com/Devasena-K09/Slantz-Releases)
 
 ### Weather Application
 
@@ -256,8 +256,8 @@ A structured learning and problem-solving journey covering:
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://titanchatx.questtitan.in">
-<img src="https://img.shields.io/badge/TitanChatX-080812?style=for-the-badge&logoColor=white"/>
+<a href="https://Slantz.questtitan.in">
+<img src="https://img.shields.io/badge/Slantz-080812?style=for-the-badge&logoColor=white"/>
 </a>
 
 <a href="https://questtitan.in">
